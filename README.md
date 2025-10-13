@@ -1,1 +1,1 @@
-TEST CHANGES FOR STUDYING
+Ману поменялъ
